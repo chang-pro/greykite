@@ -53,9 +53,10 @@ def compare_two_dfs_on_index(
         Each column represents a variable / component to be compared.
         If it is not passed or None, all the columns except for ``index_col`` will
         be used.
-    relative_diff : `bool`, default True
-        It determines if diff is to be simple diff or relative diff obtained by
-        dividing the diff by the absolute values of first dataframe for each value column.
+    relative_diff : `bool`, default False
+        By default, subtracts the first dataframe's values from the second's.
+        If True, divides each difference by the absolute value of the
+        corresponding entry in the first dataframe.
 
     Returns
     -------
